@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Dheekshitha 👋
 
-<!--
-**dheekshitha265/dheekshitha265** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech student in Artificial Intelligence & Data Science  
+💻 Interested in Data Engineering, AI/ML, and Cloud Technologies  
+🐍 Skilled in Python, SQL, Tableau, and Machine Learning concepts  
+📊 Passionate about building data-driven and AI-based solutions  
 
-Here are some ideas to get you started:
+## Projects
+- Book Genre Prediction using Machine learning
+- Realistic Face Generation using GANs
+- Quantum Machine Learning for Drug Discovery
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Snowflake
+- Data Engineering
+- Cloud Technologies
+
+📫 LinkedIn: linkedin.com/in/dheekshitha-bandari-7330922a4

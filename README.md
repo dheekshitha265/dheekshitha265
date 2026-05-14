@@ -9,6 +9,7 @@
 - Book Genre Prediction using Machine learning
 - Realistic Face Generation using GANs
 - Quantum Machine Learning for Drug Discovery
+- Supermarket Billing System Using Web Cam
 
 ## Currently Learning
 - Snowflake
